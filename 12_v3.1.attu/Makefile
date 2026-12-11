@@ -1,6 +1,6 @@
 all: push
 
-TAG = v2.5.6
+TAG = v3.1.attu
 PREFIX = crpi-8kvyt6flnal17nk5.cn-beijing.personal.cr.aliyuncs.com
 IMAGE_NAME = liveno/attu
 STATUS = 无法自动构建   # 状态: 已自动构建, 未构建
