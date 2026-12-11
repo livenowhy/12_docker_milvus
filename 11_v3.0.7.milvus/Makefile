@@ -1,6 +1,6 @@
 all: push
 
-TAG = 3.0-20261211
+TAG = v3.0.7
 PREFIX = crpi-8kvyt6flnal17nk5.cn-beijing.personal.cr.aliyuncs.com
 IMAGE_NAME = liveno/milvus
 STATUS = 无法自动构建   # 状态: 已自动构建, 未构建
